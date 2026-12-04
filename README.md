@@ -59,7 +59,7 @@ The raw prices file could not be used as it arrived. Before cleaning each column
 | Day Price, Day High, Day Low, 12m High, 12m Low | Clean numbers | Kept, and renamed to names without spaces (Close, Day_High, Day_Low, High_12m, Low_12m) |
 | 33 rows | The closing price fell outside that day's low to high range | Flagged them in Price_Outside_Day_Range instead of deleting them |
 
-One step went wrong and I caught it. My first version of the replacement for the dashes also deleted the minus sign inside every negative number, so -0.77% became 00.77%, and every price fall looked like a gain. I found it by comparing Change against the sign in Change%, then fixed it by making the replacement match only a cell that is exactly "-". I now check the sign of negative values after any replace step.
+
 
 I also added three calculated columns.
 
