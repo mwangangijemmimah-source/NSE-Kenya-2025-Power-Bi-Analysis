@@ -117,10 +117,6 @@ Returns are price returns and exclude dividends, because the adjusted price colu
 
 
 
-## About
-
-Built by Jemimimah Mwangangi, a finance analyst based in Nairobi, working towards data and financial analysis roles. I am open to conversations about work: [LinkedIn link].
-
 ## Credit
 
 Price data: Barack Wanjawa, *Kenya Nairobi Securities Exchange (NSE) All Stocks Prices 2025*, Mendeley Data, CC BY 4.0.
